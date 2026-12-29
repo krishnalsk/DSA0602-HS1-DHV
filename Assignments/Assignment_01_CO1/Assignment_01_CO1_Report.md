@@ -1,4 +1,5 @@
 # DSA06 — Assignment 1 (CO1): Aesthetics, Axes and Colour
+**Name:** MADDIRALA BALAMURALI KRISHNA | **Register No.:** 192325015 | **Slot:** ______  
 **Title:** Redesigning the Monthly Market Bulletin of a State Agricultural Marketing Board  
 **Python Implementation:** [`Assignment_01_CO1_Solution.py`](Assignment_01_CO1_Solution.py)  
 **PDF Submission:** [`Assignment_01_CO1_Submission.pdf`](Assignment_01_CO1_Submission.pdf)
