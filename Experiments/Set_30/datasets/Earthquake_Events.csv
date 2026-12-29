@@ -1,0 +1,7 @@
+Event_ID,Region,Latitude,Longitude,Depth_km,Magnitude,Felt_Reports,Event_Date
+EQ1,Himalaya,30.5,79.1,10,5.4,820,2025-01-12
+EQ2,Andaman,12.2,93.0,35,6.1,150,2025-02-03
+EQ3,Japan,36.1,140.2,60,6.8,2400,2025-02-20
+EQ4,Indonesia,-6.5,105.4,120,5.9,300,2025-03-08
+EQ5,Chile,-33.0,-71.6,25,7.2,5100,2025-03-29
+EQ6,Turkey,38.4,37.2,15,5.6,1900,2025-04-15
