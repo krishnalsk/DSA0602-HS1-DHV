@@ -1,0 +1,7 @@
+Job_ID,Role,Skill,City,Experience_yrs,Salary_LPA,Work_Mode,Applicants
+J01,Data Analyst,SQL,Bengaluru,2,8,Hybrid,340
+J02,ML Engineer,Python,Hyderabad,4,22,Remote,520
+J03,Data Engineer,Spark,Pune,5,20,Hybrid,210
+J04,GenAI Engineer,LLMs,Bengaluru,3,30,Remote,880
+J05,BI Developer,Tableau,Chennai,3,11,On-site,150
+J06,Data Scientist,R,Mumbai,6,26,Hybrid,300
