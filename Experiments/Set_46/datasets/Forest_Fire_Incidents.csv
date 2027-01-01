@@ -1,0 +1,7 @@
+Incident_ID,State,Month,Temperature_C,Humidity_pct,Wind_kmh,Area_Burned_ha,Fire_Weather_Index
+FF1,Uttarakhand,Apr,34,22,18,450,62
+FF2,Odisha,Mar,36,18,15,820,70
+FF3,Madhya Pradesh,May,41,12,20,1250,85
+FF4,Himachal Pradesh,Jun,30,30,12,120,40
+FF5,Telangana,Feb,33,28,10,60,35
+FF6,Chhattisgarh,Apr,39,15,22,980,78

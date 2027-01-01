@@ -1,0 +1,7 @@
+Shipment_ID,Origin_Hub,Destination,Mode,Weight_kg,Distance_km,Transit_Days,On_Time
+SH1,Chennai,Delhi,Rail,1200,2180,4,Yes
+SH2,Mumbai,Kolkata,Road,800,1960,6,No
+SH3,Chennai,Bengaluru,Road,450,350,1,Yes
+SH4,Delhi,Guwahati,Air,150,1900,1,Yes
+SH5,Mumbai,Delhi,Rail,1500,1400,3,Yes
+SH6,Delhi,Chennai,Road,950,2180,7,No
